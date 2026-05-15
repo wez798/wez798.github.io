@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>我的第一个GitHub Pages博客</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f0f0f0;
+        }
+        .blog-post {
+            background-color: white;
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 90%;
+            height: auto;
+            margin: 10px;
+            border-radius: 8px;
+        }
+        .image-caption {
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blog-post">
+        <h1>欢迎来到我的个人博客！</h1>
+        <p>这是我的第一篇博文，用于完成Web程序设计实验。</p>
+        
+        <hr>
+
+        <!-- 实验要求1：一张使用绝对路径引用的图片 -->
+        <h2>1. 从外部引用的图片 (绝对路径)</h2>
+        <img src="image/huonan.jpg" alt="魔丸--火男">
+        <p class="image-caption">这张图片使用了绝对路径（URL）。</p>
+
+        <!-- 实验要求2：一张使用相对路径引用的图片 -->
+        <h2>2. 从本地引用的图片 (相对路径)</h2>
+        <img src="image/yelu.jpg" alt="灵珠--夜露">
+        <p class="image-caption">这张图片使用了相对路径，指向了本地的 image/yelu.jpg 文件。</p>
+        <p>相对路径 "./image/yelu.jpg" 表示从当前网页所在目录（myblog文件夹）开始，<br> 
+        先进入 "image" 文件夹，再找到 "yelu.jpg" 文件。</p>
+
+        <hr>
+        <footer>
+            <p>© 2026 我的GitHub Pages博客</p>
+        </footer>
+    </div>
+</body>
+</html>
